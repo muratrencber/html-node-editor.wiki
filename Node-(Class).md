@@ -13,11 +13,12 @@
 - [**Element**](https://developer.mozilla.org/en-US/docs/Web/API/Element) HTMLDummyContainer
 - [**Vector2**](https://github.com/muratrencber/html-node-editor/wiki/Vector2-(Class)) position
 ### Functions
-- SetType(string typeName)
+- [**SetType**](#settypestring-typename)([**string**](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String) typeName)
 - RefreshPanels()
 - AddEssentialPanels()
-- SetAdditionalInfo(string key, object value)
-- GetAdditionalInfo(string key)
-- DeleteAdditionalInfo(string key)
-- DrawHTMLGrid(Vector2 position, float divScale, Vector2 buttonScale)
-- RefreshConButtonsAndPositions(Element container, Vector2 buttonScale)
+- SetAdditionalInfo([**string**](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String) key, object value)
+- GetAdditionalInfo([**string**](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String) key)
+- DeleteAdditionalInfo([**string**](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String) key)
+- DrawHTMLGrid([**Vector2**](https://github.com/muratrencber/html-node-editor/wiki/Vector2-(Class)) position, float divScale, [**Vector2**](https://github.com/muratrencber/html-node-editor/wiki/Vector2-(Class)) buttonScale)
+- RefreshConButtonsAndPositions([**Element**](https://developer.mozilla.org/en-US/docs/Web/API/Element) container, Vector2 buttonScale)
+### SetType([**string**](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String) typeName)
